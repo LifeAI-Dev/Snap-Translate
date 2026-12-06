@@ -10,10 +10,10 @@
 
 <p><a href="https://github.com/LifeAI-Dev/Snap-Translate/releases"><img src="https://img.shields.io/github/v/release/LifeAI-Dev/Snap-Translate?style=flat-square&labelColor=30363d&color=4f8bff&label=version" alt="version"></a> <img src="https://img.shields.io/badge/Windows-11-4f8bff?style=flat-square&labelColor=30363d&color=4f8bff" alt="Windows: 11"> <img src="https://img.shields.io/badge/works-offline-4f8bff?style=flat-square&labelColor=30363d&color=4f8bff" alt="works: offline"> <img src="https://img.shields.io/badge/price-free%20for%20personal%20use-4f8bff?style=flat-square&labelColor=30363d&color=4f8bff" alt="price: free for personal use"></p>
 
-<a href="https://lifeai.ovh/snap-translate"><img src="assets/btn-website-he.png" height="54" alt="להורדה מהאתר"></a>&nbsp;&nbsp;
+<a href="https://lifeailabs.com/snap-translate"><img src="assets/btn-website-he.png" height="54" alt="להורדה מהאתר"></a>&nbsp;&nbsp;
 <a href="https://ko-fi.com/lifeai"><img src="assets/btn-support.png" height="54" alt="תמכו בנו ב-Ko-fi"></a>
 
-<a href="#מתרגם-הכל-שומר-על-הכל">יכולות</a> · <a href="#מוכנים-לתרגם-תוך-דקה">מתחילים</a> · <a href="#דרישות-ופרטים-טכניים">דרישות</a> · <a href="#שאלות-נפוצות">שאלות נפוצות</a> · <a href="#משוב-ותמיכה">תמיכה</a>
+<a href="#למה-snap-translate">יכולות</a> · <a href="#מוכנים-לתרגם-תוך-דקה">מתחילים</a> · <a href="#דרישות-מערכת">דרישות</a> · <a href="#שאלות-נפוצות">שאלות נפוצות</a> · <a href="#משוב-ותמיכה">תמיכה</a>
 
 ‏<a href="README.md">English</a> · <b>עברית</b>
 
@@ -36,13 +36,13 @@
 </table>
 </div>
 
-## מתרגם הכל. שומר על הכל.
+## למה Snap Translate
 
 <table>
 <tr>
-<td width="33%" valign="top"><img src="assets/icons/languages.svg" width="44" height="44" alt=""><br><b>כמה שפות על אותו מסך</b><br>השפה מזוהה לכל שורה בנפרד, כך שגם צ'אט, פורום או אתר שמערבבים שפות מתורגמים כולם.</td>
+<td width="33%" valign="top"><img src="assets/icons/message.svg" width="44" height="44" alt=""><br><b>כמה שפות על אותו מסך</b><br>השפה מזוהה לכל שורה בנפרד, כך שגם צ'אט, פורום או אתר שמערבבים שפות מתורגמים כולם.</td>
+<td width="33%" valign="top"><img src="assets/icons/languages.svg" width="44" height="44" alt=""><br><b>יותר מ-400 שפות</b><br>כולל שפות אזוריות ונדירות, עם זיהוי שפה אוטומטי.</td>
 <td width="33%" valign="top"><img src="assets/icons/wifi-off.svg" width="44" height="44" alt=""><br><b>עובד גם בלי אינטרנט</b><br>הזיהוי והתרגום רצים על המחשב, במסך ובמסמכים.</td>
-<td width="33%" valign="top"><img src="assets/icons/globe.svg" width="44" height="44" alt=""><br><b>יותר מ-400 שפות</b><br>כולל שפות אזוריות ונדירות, עם זיהוי שפה אוטומטי.</td>
 </tr>
 <tr>
 <td width="33%" valign="top"><img src="assets/icons/check-circle.svg" width="44" height="44" alt=""><br><b>מספרים, מחירים וכתובות נשמרים</b><br>תרגום שמשנה מחיר, גרסה, כתובת או נתיב נדחה, כך שהפרטים החשובים נשארים בדיוק כמו במקור.</td>
@@ -53,7 +53,7 @@
 
 ## מוכנים לתרגם תוך דקה.
 
-מורידים את קובץ ההתקנה מ<a href="https://lifeai.ovh/snap-translate"><b>עמוד Snap Translate באתר lifeai.ovh</b></a>. כשיוצאת גרסה חדשה, התוכנה מתעדכנת בעצמה.
+מורידים את קובץ ההתקנה מ<a href="https://lifeailabs.com/snap-translate"><b>עמוד Snap Translate באתר lifeailabs.com</b></a>. כשיוצאת גרסה חדשה, התוכנה מתעדכנת בעצמה.
 
 <table>
 <tr>
@@ -65,18 +65,19 @@
 
 כל הגרסאות ומה השתנה בכל אחת: <a href="https://github.com/LifeAI-Dev/Snap-Translate/releases">Releases</a>.
 
-## דרישות ופרטים טכניים.
+## דרישות מערכת.
 
 <table>
-<tr><td width="28%"><b>מערכת הפעלה</b></td><td>Windows 11</td></tr>
-<tr><td width="28%"><b>כרטיס מסך</b></td><td>התקנה אחת לכל מחשב. עם כרטיס מסך של NVIDIA ההאצה יורדת אוטומטית</td></tr>
-<tr><td width="28%"><b>שפות</b></td><td>יותר מ-400, עם זיהוי שפה אוטומטי</td></tr>
-<tr><td width="28%"><b>מסמכים</b></td><td>PDF, Word, Excel, PowerPoint ותמונות. קבצי Office ישנים (DOC, XLS, PPT, RTF) דורשים Microsoft Office או LibreOffice</td></tr>
-<tr><td width="28%"><b>הפעלה</b></td><td>מקש קיצור גלובלי (ברירת המחדל <span dir="ltr"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd></span>) או לחיצה על הכפתור הצף</td></tr>
-<tr><td width="28%"><b>שפת ממשק</b></td><td>עברית ואנגלית, עם ערכה כהה ובהירה</td></tr>
-<tr><td width="28%"><b>מנועי תרגום</b></td><td>ארבעה מנועים לבחירה, בכמה גדלים ורמות דיוק</td></tr>
-<tr><td width="28%"><b>אינטרנט</b></td><td>נדרש רק להורדת המודל בשימוש הראשון ולבדיקת עדכונים</td></tr>
+<tr><th></th><th width="36%">מינימום<br><sub>עובדת, עם המתנה</sub></th><th width="36%">מומלץ<br><sub>תרגום תוך שנייה</sub></th></tr>
+<tr><td width="28%"><b>מערכת הפעלה</b></td><td>Windows 11, 64 ביט</td><td>Windows 11, 64 ביט</td></tr>
+<tr><td width="28%"><b>מעבד</b></td><td>Intel Core i5 דור 8 או AMD Ryzen 5 2600</td><td>Intel Core i5 דור 12 או AMD Ryzen 5 5600</td></tr>
+<tr><td width="28%"><b>זיכרון</b></td><td>8GB RAM</td><td>16GB RAM</td></tr>
+<tr><td width="28%"><b>כרטיס מסך</b></td><td>לא נדרש</td><td>NVIDIA GeForce RTX 2060 (6GB)</td></tr>
+<tr><td width="28%"><b>אחסון</b></td><td>3.5GB פנויים</td><td>5GB פנויים</td></tr>
+<tr><td><b>מה לצפות</b></td><td>מסך מלא מתורגם תוך כ-14 שניות.</td><td>מסך מלא מתורגם בפחות משנייה.</td></tr>
 </table>
+
+<sub>הזיכרון כולל גם את מה ש-Windows עצמו צורך. הנתונים נמדדו על התוכנה עצמה.</sub>
 
 ## שאלות נפוצות
 
@@ -92,7 +93,7 @@
 <summary><b>האם Snap Translate חינמית?</b></summary>
 <br>
 
-כן. Snap Translate חינמית לשימוש אישי שאינו מסחרי. לשימוש מסחרי, למשל בעסק או בארגון, <a href="https://lifeai.ovh/contact">פנו אלינו</a> לקבלת רישיון. התנאים המלאים מופיעים בהסכם הרישיון שמצורף לתוכנה.
+כן. Snap Translate חינמית לשימוש אישי שאינו מסחרי. לשימוש מסחרי, למשל בעסק או בארגון, <a href="https://lifeailabs.com/contact">פנו אלינו</a> לקבלת רישיון. התנאים המלאים מופיעים בהסכם הרישיון שמצורף לתוכנה.
 
 </details>
 
@@ -108,7 +109,15 @@
 <summary><b>איך מתרגמים טקסט שמופיע על המסך או בתמונה?</b></summary>
 <br>
 
-ב-Snap Translate לוחצים Ctrl+Alt+T, והתרגום מופיע מעל הטקסט המקורי בכל חלון: אתר, תוכנה, משחק, תמונה או צילום מסך. לא צריך להעתיק טקסט או לעבור לחלון אחר.
+ב-Snap Translate לוחצים <span dir="ltr"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd></span>, והתרגום מופיע מעל הטקסט המקורי בכל חלון: אתר, תוכנה, משחק, תמונה או צילום מסך. לא צריך להעתיק טקסט או לעבור לחלון אחר.
+
+</details>
+
+<details>
+<summary><b>אפשר לתרגם רק חלק מהמסך?</b></summary>
+<br>
+
+כן. לוחצים על הכפתור הצף או על <span dir="ltr"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>R</kbd></span>, ומסמנים מלבן. רק מה שבתוכו מתורגם. לחיצה ארוכה על הכפתור, או <span dir="ltr"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd></span>, מתרגמת את המסך כולו.
 
 </details>
 
@@ -124,7 +133,7 @@
 <summary><b>האם צילומי המסך או המסמכים נשלחים לשרת?</b></summary>
 <br>
 
-לא. Snap Translate מתרגמת על המחשב עצמו, ולכן היא עובדת גם בלי חיבור לאינטרנט. התוכנה מתחברת לרשת רק בשימוש הראשון, להורדת המודל, ולבדיקת עדכונים. הפרטים המלאים ב<a href="https://lifeai.ovh/privacy">מדיניות הפרטיות</a>.
+לא. Snap Translate מתרגמת על המחשב עצמו, ולכן היא עובדת גם בלי חיבור לאינטרנט. התוכנה מתחברת לרשת רק בשימוש הראשון, להורדת המודל, ולבדיקת עדכונים. הפרטים המלאים ב<a href="https://lifeailabs.com/privacy">מדיניות הפרטיות</a>.
 
 </details>
 
@@ -170,7 +179,7 @@
 
 ## על המאגר הזה
 
-במאגר הזה מתפרסמים קובצי ההתקנה של Snap Translate. כל גרסה מופיעה תחת <a href="https://github.com/LifeAI-Dev/Snap-Translate/releases">Releases</a> עם קובץ ההתקנה שלה, וכפתור ההורדה באתר <a href="https://lifeai.ovh/snap-translate">lifeai.ovh</a> מוביל תמיד לגרסה החדשה ביותר. קוד המקור של התוכנה לא נמצא כאן.
+במאגר הזה מתפרסמים קובצי ההתקנה של Snap Translate. כל גרסה מופיעה תחת <a href="https://github.com/LifeAI-Dev/Snap-Translate/releases">Releases</a> עם קובץ ההתקנה שלה, וכפתור ההורדה באתר <a href="https://lifeailabs.com/snap-translate">lifeailabs.com</a> מוביל תמיד לגרסה החדשה ביותר. קוד המקור של התוכנה לא נמצא כאן.
 
 ## משוב ותמיכה
 
@@ -178,22 +187,22 @@
 <tr>
 <td width="33%" valign="top"><img src="assets/icons/alert.svg" width="44" height="44" alt=""><br><b>מצאתם תקלה?</b><br><a href="https://github.com/LifeAI-Dev/Snap-Translate/issues/new?template=bug_report.yml">פתחו דיווח על תקלה</a></td>
 <td width="33%" valign="top"><img src="assets/icons/sparkles.svg" width="44" height="44" alt=""><br><b>יש לכם רעיון?</b><br><a href="https://github.com/LifeAI-Dev/Snap-Translate/issues/new?template=feature_request.yml">הציעו יכולת חדשה</a></td>
-<td width="33%" valign="top"><img src="assets/icons/mail.svg" width="44" height="44" alt=""><br><b>כל דבר אחר</b><br>כתבו לנו: <a href="mailto:contact@lifeai.ovh">contact@lifeai.ovh</a></td>
+<td width="33%" valign="top"><img src="assets/icons/mail.svg" width="44" height="44" alt=""><br><b>כל דבר אחר</b><br>כתבו לנו: <a href="mailto:contact@lifeailabs.com">contact@lifeailabs.com</a></td>
 </tr>
 </table>
 
 ## רישיון
 
-‏Snap Translate חינמית לשימוש אישי שאינו מסחרי. לשימוש מסחרי, למשל בעסק או בארגון, <a href="https://lifeai.ovh/contact">פנו אלינו</a> לקבלת רישיון. התנאים המלאים מופיעים בהסכם הרישיון שמצורף לתוכנה.
+‏Snap Translate חינמית לשימוש אישי שאינו מסחרי. לשימוש מסחרי, למשל בעסק או בארגון, <a href="https://lifeailabs.com/contact">פנו אלינו</a> לקבלת רישיון. התנאים המלאים מופיעים בהסכם הרישיון שמצורף לתוכנה.
 
-<a href="https://lifeai.ovh/terms">תנאי שימוש</a> · <a href="https://lifeai.ovh/privacy">מדיניות פרטיות</a>
+<a href="https://lifeailabs.com/terms">תנאי שימוש</a> · <a href="https://lifeailabs.com/privacy">מדיניות פרטיות</a>
 
 ## עוד מבית LifeAi
 
 <table>
-<tr><td width="64" align="center"><img src="assets/more/swift-speak.png" width="44" alt=""></td><td><b>Swift Speak</b><br>הקלדה קולית ל-Windows, גם בלי אינטרנט</td><td><a href="https://lifeai.ovh/swift-speak">לאתר</a></td></tr>
-<tr><td width="64" align="center"><img src="assets/more/searchable.png" width="44" alt=""></td><td><b>SearchAble</b><br>חיפוש קבצים במחשב לפי תוכן ומשמעות</td><td><a href="https://lifeai.ovh/searchable">לאתר</a></td></tr>
-<tr><td width="64" align="center"><img src="assets/more/drivelog.png" width="44" alt=""></td><td><b>DriveLog</b><br>יומן וסוכן קולי למורי נהיגה</td><td>בקרוב · <a href="https://lifeai.ovh/drivelog">לאתר</a></td></tr>
+<tr><td width="64" align="center"><img src="assets/more/swift-speak.png" width="44" alt=""></td><td><b>Swift Speak</b><br>הקלדה קולית ל-Windows, גם בלי אינטרנט</td><td><a href="https://lifeailabs.com/swift-speak">לאתר</a></td></tr>
+<tr><td width="64" align="center"><img src="assets/more/searchable.png" width="44" alt=""></td><td><b>SearchAble</b><br>חיפוש קבצים במחשב לפי תוכן ומשמעות</td><td><a href="https://lifeailabs.com/searchable">לאתר</a></td></tr>
+<tr><td width="64" align="center"><img src="assets/more/drivelog.png" width="44" alt=""></td><td><b>DriveLog</b><br>יומן וסוכן קולי למורי נהיגה</td><td>בקרוב · <a href="https://lifeailabs.com/drivelog">לאתר</a></td></tr>
 </table>
 
 <br>
@@ -206,7 +215,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lifeai-dark.png"><img src="assets/lifeai-light.png" width="72" alt="LifeAi"></picture>
 
-<sub>נבנה על ידי <a href="https://lifeai.ovh/"><b>LifeAi</b></a> · מוצרי תוכנה ובינה מלאכותית</sub>
+<sub>נבנה על ידי <a href="https://lifeailabs.com/"><b>LifeAi</b></a> · מוצרי תוכנה ובינה מלאכותית</sub>
 
 </div>
 
